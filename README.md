@@ -1,7 +1,7 @@
 # Travaux Informatique
 
 **Auteur :** Nelen Nathan  
-**Année d'étude :** 2024 - 2025
+**Année d'étude :** 2024 - ...
 
 Bienvenue dans le dépôt de mes travaux d'école ! C'est ici que je stocke et organise tout le code que je réalise dans le cadre de mes cours d'informatique, principalement axés sur le langage C.
 
